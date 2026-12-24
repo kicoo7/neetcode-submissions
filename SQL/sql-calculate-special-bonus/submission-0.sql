@@ -1,0 +1,3 @@
+-- Write your query below
+select employee_id,
+CASE WHEN employee_id % 2 = 1 AND name NOT LIKE 'M%' THEN salary else 0 end as bonus from employees order by employee_id
